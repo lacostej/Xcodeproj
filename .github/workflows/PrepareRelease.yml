@@ -1,5 +1,7 @@
 name: Prepare release
 on:
+  push:
+    branches: [test-prepare-release]
   workflow_dispatch:
     inputs:
       bump:
@@ -16,7 +18,6 @@ permissions:
 
 jobs:
   version_bump:
-    if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -32,7 +33,8 @@ jobs:
 
       - name: Open the version bump pull request
         env:
-          BUMP: ${{ inputs.bump }}
+          BUMP: patch
+          GH_REPO: lacostej/Xcodeproj
           GH_TOKEN: ${{ github.token }}
         run: |
           bundle exec rake "version_bump[$BUMP]"
