@@ -3,6 +3,25 @@
 After 1.29.0, `rake version_bump` writes the entries from the pull request titles.
 
 
+## 1.28.2 (2026-12-30)
+
+* [ci] publish: remove the step that fails without a tracked .bundle/config (#1084) via Jerome Lacoste (@lacostej)
+* [ci] test Ruby 4.1 (#1083) via Jerome Lacoste (@lacostej)
+* Bump ruby/setup-ruby from 1.348.0 to 1.349.0 (#1078) via dependabot[bot] (@dependabot[bot])
+* [ci] test Ruby 4.1.0-preview2, without letting it fail the run (#1076) via Jerome Lacoste (@lacostej)
+* build: support publishing via CI (#1073) via Connor Tumbleson (@iBotPeaches)
+* chore: rename to fastlane org (#1074) via Connor Tumbleson (@iBotPeaches)
+* Bump ruby/setup-ruby from 1.344.0 to 1.346.0 (#1072) via dependabot[bot] (@dependabot[bot])
+* Bump ruby/setup-ruby from 1.338.0 to 1.344.0 (#1071) via Jerome Lacoste (@dependabot[bot])
+* Require rexml 3.4.2 or later (#1067) via Jerome Lacoste (@lacostej)
+* Pin workflow actions to commit SHAs and make the token read-only (#1061) via Jerome Lacoste (@lacostej)
+* Run the specs on Ruby 4.0 (#1060) via Jerome Lacoste (@lacostej)
+* [Ruby] Ruby 2.7 is now the minimum (dropping Ruby 2.6) (#1053) via Connor Tumbleson (@iBotPeaches)
+* Allow colored2 4.x (#1055) via Eric Amorde (@lacostej)
+* Merge 1-28-stable (#1047) via Eric Amorde (@amorde)
+* Merge 1-28-stable (#1045) via Eric Amorde (@amorde)
+
+
 ## 1.28.1 (2026-07-06)
 
 ##### Enhancements
